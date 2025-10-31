@@ -1,0 +1,26 @@
+{
+  "patients": [
+    "Pavani"
+  ],
+  "departments": [
+    "Cardio"
+  ],
+  "doctors": {
+    "1": {
+      "name": "Shreya",
+      "spec": "Cardiologist"
+    }
+  },
+  "patient_records": {
+    "1": {
+      "name": "Pavani",
+      "age": 26,
+      "dept": "Cardio",
+      "disease": "Heart hole",
+      "registered": "2025-10-31 21:42:53",
+      "doctor": "Shreya"
+    }
+  },
+  "next_pid": 2,
+  "next_doc_id": 2
+}
